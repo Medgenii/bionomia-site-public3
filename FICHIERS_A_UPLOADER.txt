@@ -1,0 +1,115 @@
+📋 LISTE COMPLÈTE DES FICHIERS À UPLOADER SUR GITHUB
+
+🎯 FICHIERS DE CONFIGURATION (PRIORITÉ - À METTRE À JOUR EN PREMIER)
+✅ package.json - CORRIGÉ (dépendances dans dependencies)
+✅ vercel.json - CORRIGÉ (npm au lieu de pnpm)
+✅ vite.config.ts - Configuration Vite
+✅ tailwind.config.js - Configuration TailwindCSS  
+✅ postcss.config.js - Configuration PostCSS
+✅ tsconfig.json - Configuration TypeScript principale
+✅ tsconfig.app.json - Configuration TypeScript app
+✅ tsconfig.node.json - Configuration TypeScript Node
+✅ components.json - Configuration shadcn/ui
+✅ eslint.config.js - Configuration ESLint
+
+📁 DOSSIERS COMPLETS À COPIER
+
+1. 📂 src/ (TOUT LE CONTENU)
+   ├── App.tsx
+   ├── index.css
+   ├── main.tsx
+   ├── vite-env.d.ts
+   ├── components/
+   │   ├── ChatBot.tsx
+   │   ├── ErrorBoundary.tsx
+   │   ├── VideoPlayer.tsx
+   │   ├── checkout/
+   │   │   └── CheckoutForm.tsx
+   │   ├── layout/
+   │   │   ├── Footer.tsx
+   │   │   ├── Navigation.tsx
+   │   │   └── ScrollToTop.tsx
+   │   └── ui/
+   │       ├── ChatbotBubble.tsx
+   │       └── TrustBar.tsx
+   ├── config/
+   │   └── stripe.ts
+   ├── context/
+   │   └── CartContext.tsx
+   ├── hooks/
+   │   └── use-mobile.tsx
+   ├── lib/
+   │   ├── stripe.ts
+   │   ├── supabase.ts
+   │   └── utils.ts
+   └── pages/
+       ├── AboutPage.tsx
+       ├── AnalyseIAPage.tsx
+       ├── CartPage.tsx
+       ├── CheckoutPage.tsx
+       ├── ContactPage.tsx
+       ├── HomePage.tsx
+       ├── OrderConfirmationPage.tsx
+       └── ProductPage.tsx
+
+2. 📂 public/ (TOUT LE CONTENU)
+   ├── logo-bionomia.jpg
+   ├── use.txt
+   ├── images/
+   │   ├── 8b40936d-a81b-45f5-b3e2-c7806ba4b3ae.jpeg
+   │   ├── IMG_4295.jpeg
+   │   ├── IMG_4296.jpeg
+   │   ├── IMG_4297.jpeg
+   │   └── a998adee-7efd-452c-8f9c-3ebff884b86a.jpeg
+   └── videos/
+       ├── 1A74172D-AF22-4958-A5AF-C4639A9A2132-video.mp4
+       ├── 631E24E3-2DB6-41A7-B9FD-47C899EB7A69-video.mp4
+       ├── A61A8136-272B-46E4-8A57-71205F235B3F-video.mp4
+       ├── AC1C4BC6-426E-4F5E-BBC7-90A88DEEC865-video.mp4
+       ├── AED0F707-19E9-4E44-BFAA-7BD34B311E63-video.mp4
+       ├── B4766007-6914-425E-A59D-2BB48587CE08-video.mp4
+       ├── new-hero-video.mp4
+       └── video_2025-11-04_12-45-00.mp4
+
+3. 📂 supabase/ (TOUT LE CONTENU)
+   └── functions/
+       ├── ai-skin-analysis/
+       │   └── index.ts
+       ├── create-payment-intent/
+       │   └── index.ts
+       ├── newsletter-subscribe/
+       │   └── index.ts
+       └── send-contact-email/
+           └── index.ts
+
+📄 FICHIERS INDIVIDUELS
+
+🔹 index.html - Point d'entrée du site
+🔹 README.md - Documentation du projet
+🔹 DEPLOYMENT_GUIDE.md - Guide de déploiement
+🔹 MISSION_ACCOMPLIE.md - Rapport de mission
+🔹 SUPABASE_SECRETS_CONFIG.md - Configuration Supabase
+🔹 TESTING_CHECKLIST.md - Checklist de tests
+🔹 build.sh - Script de build
+🔹 test-progress-final.md - Progrès des tests
+🔹 test-progress-modernisation.md - Progrès modernisation
+🔹 test-progress.md - Progrès général
+🔹 --store-dir - Dossier temporaire/cache
+
+⚠️ IMPORTANT - NE PAS UPLOADER
+❌ dossier dist/ (généré automatiquement)
+❌ dossier node_modules/ (dépendances)
+
+🎯 ORDRE DE PRIORITÉ POUR L'UPLOAD
+
+1. PREMIER : package.json + vercel.json (corrigés)
+2. DEUXIÈME : Dossier src/ complet
+3. TROISIÈME : Dossier public/ complet  
+4. QUATRIÈME : Dossier supabase/ complet
+5. CINQUIÈME : Fichiers individuels restants
+
+🔗 URL de destination GitHub
+https://github.com/Medgenii/bionomia-site-public
+
+---
+Créé le 2025-11-06 18:29:11
